@@ -1,5 +1,1 @@
-一、深度優先搜尋（DFS）
-A → B → D → E → G → H → C → F
-二、廣度優先搜尋（BFS）
 A → B → C → D → E → F → G → H
-
